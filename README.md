@@ -1,17 +1,19 @@
-<a href="https://github.com/Ji-johns/Ji-johns/blob/main/Blue%20Modern%20Lets%20Do%20This%20LinkedIn%20Banner.png">
-  <img src="https://github.com/Ji-johns/Ji-johns/blob/main/Blue%20Modern%20Lets%20Do%20This%20LinkedIn%20Banner.png"
-</a>
-<h1 align="center">Hi 👋, I'm Jijohns </h1>
-<h3 align="center">A Tech enthusiast from Earth </h3>
+## 👋 Greetings
 
+I'm a computer science enthusiast with a strong interest in exploring how software and systems work at a deeper level.
 
-- 📫 How to reach me **jijohnsjohnson178@gmail.com**
+I primarily enjoy working with **computer software**, and I’m gradually expanding my knowledge into the **hardware side of computing** to build a more complete understanding of systems.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+I’m also exploring the domains of **Artificial Intelligence and Machine Learning**, where I’m currently in the learning phase and actively building my foundation through practice and experimentation.
 
-<a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="" height="30" width="40" /></a>
-</p>
+### 🌱 Currently Learning
+- Core computer science concepts  
+- Backend development fundamentals  
+- Basics of AI & Machine Learning  
 
-<h3 align="left">🌐 Tech enthusiast
-"Tech-savvy individual with a passion for crafting useful software. Currently immersed in the world of web3 and blockchain, with aspirations to build my own operating system. A diehard Linux user, always seeking new tech adventures."
+### 📚 Interests Beyond Tech
+- Reading (fiction & non-fiction)
+- Running
+- Watching movies
+
+I’m driven by curiosity and consistency, and I enjoy learning things by building and experimenting.
